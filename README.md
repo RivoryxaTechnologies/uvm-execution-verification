@@ -6,7 +6,7 @@ its classes and scoreboard, using an open-source simulator?
 
 Yes. The runner fetches these immutable public inputs:
 
-- [Rivoryxa UVM ALU testbench](https://github.com/Rivoryxa-Technologies/uvm-alu-testbench), commit `6f885404ba5cda6ed7699cdef54abf1c6949cdaf`
+- [Rivoryxa UVM ALU testbench](https://github.com/rivoryxatechnologies/uvm-alu-testbench), commit `6f885404ba5cda6ed7699cdef54abf1c6949cdaf`
 - [Accellera UVM 2020.3.1](https://github.com/accellera-official/uvm-core), commit `78c06547a2a0a29b3dc9dcafae62b75b2ff61544`
 
 It uses Verilator `--binary --timing` to elaborate the complete UVM package,
@@ -32,7 +32,7 @@ Install Git, Python 3, a C++ compiler, make, and a recent Verilator 5 release.
 The recorded local run used Verilator 5.050. Then run:
 
 ```sh
-git clone https://github.com/Rivoryxa-Technologies/uvm-execution-verification
+git clone https://github.com/rivoryxatechnologies/uvm-execution-verification
 cd uvm-execution-verification
 make test
 ```
@@ -80,11 +80,11 @@ sources.
 
 This repository is one public example. The method it demonstrates is applied to
 real OpenHW CORE-V issues in
-[core-v-investigation-reports](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports):
+[core-v-investigation-reports](https://github.com/rivoryxatechnologies/core-v-investigation-reports):
 sixteen public GitHub issues taken to a disposition, each with its evidence,
 proof scope and limits written down.
 
 All examples are listed on the
-[Rivoryxa Technologies profile](https://github.com/Rivoryxa-Technologies).
+[Rivoryxa Technologies profile](https://github.com/rivoryxatechnologies).
 
 Website: [rivoryxatechnologies.com](https://www.rivoryxatechnologies.com/), with worked case studies and the services we offer.
